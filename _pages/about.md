@@ -11,7 +11,7 @@ Welcome to my website! I am a third-year Ph.D. student in the Computer Science D
 
 My research interests lie broadly in the intersection of theoretical computer science and probability theory. Recently I have been working on algorithms for quantum and classical statistics. As an undergraduate I worked on circuit complexity and graph algorithms.
 
-My email: william.rui.he "at" gmail.com **or** wrhe "at" cs.cmu.edu
+My email: william.rui.he "at" gmail.com 
 
 <span style="font-size:1.2em;">**Publications**</span>
 
